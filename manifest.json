@@ -1,0 +1,10 @@
+{
+  ".gitignore": "0fa87748510330d57c1a1c5abfe2a96a5eef6da77966a5529c1f0aa16d109b35",
+  "README.md": "53cdd725fa211c1a96542f2c7b7a40154b97b1b74e7519239714db15514537b2",
+  "reconcile.py": "7acb0952a756c556837412d6a9cf8e16baf7af6eeeb1ee4403ac86afa489d556",
+  "test-results.txt": "282edbc08560a3e72306eef9cc3c206ef8733ff4c7dc8e0496094862c355d4ea",
+  "test_reconcile.py": "264ff9a52cd0691ca3a3dcaf5db31c66af61a8689eae3cb40d5bdde73a34e4a2",
+  "verify_package.py": "7d88d77b4787e8f892ea705675661e3abd9b8e4e52fe7de995c29db399a06330",
+  "sample/invoices.csv": "f85235af6759a4697e43a91a8c791e1b278f7ebe4df4b8bf683da01e6de5a6b3",
+  "sample/orders.csv": "e88a62fd1b9b1eb2233a0e9df7dadbcea445d4d303b6638aaa38eb921f8fe0b3"
+}

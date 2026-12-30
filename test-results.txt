@@ -1,0 +1,19 @@
+test_amount (test_reconcile.Tests.test_amount) ... ok
+test_coverage (test_reconcile.Tests.test_coverage) ... ok
+test_duplicate (test_reconcile.Tests.test_duplicate) ... ok
+test_extra (test_reconcile.Tests.test_extra) ... ok
+test_formula (test_reconcile.Tests.test_formula) ... ok
+test_invalid_amount (test_reconcile.Tests.test_invalid_amount) ... ok
+test_invalid_date (test_reconcile.Tests.test_invalid_date) ... ok
+test_match (test_reconcile.Tests.test_match) ... ok
+test_missing (test_reconcile.Tests.test_missing) ... ok
+test_qty (test_reconcile.Tests.test_qty) ... ok
+test_report_tamper (test_reconcile.Tests.test_report_tamper) ... ok
+test_tamper (test_reconcile.Tests.test_tamper) ... ok
+test_vendor (test_reconcile.Tests.test_vendor) ... ok
+test_wrong_header (test_reconcile.Tests.test_wrong_header) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.032s
+
+OK
